@@ -19,4 +19,8 @@ public class calculadora {
     public static int potencia(int base, int exponente) {
         return (int) Math.pow(base, exponente);
     }
+
+    public static int maximo(int a, int b) {
+        return Math.max(a, b);
+    }
 }
