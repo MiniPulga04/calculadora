@@ -1,2 +1,1 @@
-<<<<<<< HEAD
-# Calculadora de ejemplo en java
+# readme 2
